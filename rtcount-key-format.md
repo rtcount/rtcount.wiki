@@ -125,6 +125,7 @@ UNION的KEY全局新增基础构成为：
 
 ### 4.1.1 "chukong_game"表Channl key的全时间，全索引的全局新增key值为：
 `new_chukong_game_dvid_a_a`
+
 其全局新增原始值存储在`set_new_chukong_game_dvid_a_a` 里面
 
                
@@ -149,8 +150,8 @@ UNION的KEY基础活跃构成为：
                
 ### 4.2.2 "chukong_game"表时间为d20160907, 索引a1值为”132”, c1值为”app”的” Channl”的活跃的key值为：
 `act_ chukong_game_dvid_d20160907_123app`
-其所有key值存储在：
-`set_act_chukong_game_dvid_d20160907_123app`
+
+其所有key值存储在： `set_act_chukong_game_dvid_d20160907_123app`
 
 
 ## 5 其它：
