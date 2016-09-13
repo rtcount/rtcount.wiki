@@ -1,4 +1,4 @@
-RTCount XML配置文件样例：
+RTCount XML配置文件解答：
 
     <all>
 	<httpport>9999</httpport>     <!-- RTCount http服务端口，必要 -->
