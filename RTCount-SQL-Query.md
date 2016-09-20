@@ -14,9 +14,9 @@
 
     select COUNT from tutorial with HOUR and index1 where tutorial_class=xxx and time <=123 and time>zxc;
 
-    select UNION from tutorial with HOUR and index1 where tutorial_class=xxx and time <=123 and time>zxc;
+    select NEW from tutorial with HOUR and index1 where tutorial_class=xxx and time <=123 and time>zxc;
 
-    select UNION_ACTIVE from tutorial with HOUR and index1 where tutorial_class=xxx and time <=123 and time>zxc;
+    select ACTIVE from tutorial with HOUR and index1 where tutorial_class=xxx and time <=123 and time>zxc;
 
     select SUM from tutorial with MIN and index2 where tutorial_class=xxx and tutorial_adress=xxx and time <=123 and time >zxc;
 
