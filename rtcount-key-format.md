@@ -107,48 +107,41 @@ MIN的KEY基础构成为：
 ### 3.2 "chukong_game"表时间为d20160907, 索引a1值为”132”, c1值为”app”的” Channl”key为：
 `min_chukong_game_dvid_d20160907_123app`
 
-## 4 UNION操作：
-UNION 有两个值读取，一个是全局新增，一个的当前时间段内的活跃（局部新增）
+## 4 NEW操作：
+NEW 操作为新增操作，属于全局新增-
+NEW的操作域为 `new_`
+NEW存储set操作域为 `set_new_`
 
-### 4.1 全局新增
-
-UNION的全局新增操作域为 `new_`
-UNION存储全局值的set操作域为 `set_new_`
-
-
-UNION的KEY全局新增基础构成为：
+NEW的KEY基础构成为：
 `"new_" + table.Name + "_" + t_key.Name + "_" + date_val + "_" + indx_val`
 
-全局新增原始值存储在下面的set里面:
+NEW原始值存储在下面的set里面:
 `"set_new_" + table.Name + "_" + t_key.Name + "_" + date_val + "_" + indx_val`
 
 
-### 4.1.1 "chukong_game"表Channl key的全时间，全索引的全局新增key值为：
+### 4.1 "chukong_game"表Channl key的全时间，全索引的NEW key值为：
 `new_chukong_game_dvid_a_a`
 
-其全局新增原始值存储在`set_new_chukong_game_dvid_a_a` 里面
+其原始值存储在`set_new_chukong_game_dvid_a_a` 里面
 
                
-### 4.1.2 "chukong_game"表时间为d20160907, 索引a1值为”132”, c1值为”app”的” Channl”的全局新增的key值为：
+### 4.2 "chukong_game"表时间为d20160907, 索引a1值为”132”, c1值为”app”的” Channl”的全局新增的key值为：
 `new_chukong_game_dvid_d20160907_123app`
 
 
-### 4.2活跃（局部新增）
-UNION的活跃操作域为 `act_`
-UNION存储活跃的set操作域为 `set_act_`
+## 4 ACTIVE操作：
+NEW 操作为计算活跃操作，属于某个时间段内容的活跃用户-
 
+ACTIVE的操作域为 `act_`
+ACTIVE存储活跃的set操作域为 `set_act_`
 
-UNION的KEY基础活跃构成为：
+ACTIVE的KEY基础构成为：
 `"act_" + table.Name + "_" + t_key.Name + "_" + date_val + "_" + indx_val`
 
 时间段内的活跃原始值存储在下面的set里面:
 `"set_act_" + table.Name + "_" + t_key.Name + "_" + date_val + "_" + indx_val`
-
-
-### 4.2.1 活跃没有全局活跃
-
                
-### 4.2.2 "chukong_game"表时间为d20160907, 索引a1值为”132”, c1值为”app”的” Channl”的活跃的key值为：
+### 4.2 "chukong_game"表时间为d20160907, 索引a1值为”132”, c1值为”app”的” Channl”的活跃的key值为：
 `act_ chukong_game_dvid_d20160907_123app`
 
 其所有key值存储在： `set_act_chukong_game_dvid_d20160907_123app`
